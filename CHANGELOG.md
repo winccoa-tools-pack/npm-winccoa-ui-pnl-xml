@@ -16,6 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - align .github files and scripts with the template (#120)
 - keep approvals on develop when a PR branch is updated (#119)
 
+## [0.1.2] - 2026-12-02
+
+### Changed
+
+- deps-dev(deps-dev): bump typescript-eslint from 8.73.0 to 8.74.0 (#116)
+- bump @winccoa-tools-pack/npm-winccoa-core (#117)
+- deps-dev(deps-dev): bump @types/node (#115)
+
 ## [0.1.1] - 2026-11-26
 
 ### Changed
